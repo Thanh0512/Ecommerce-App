@@ -5,18 +5,28 @@ const http = require("http");
 const { Server } = require("socket.io");
 const cors = require("cors");
 const connectDB = require("./config/db");
+
+// Import routes
 const authRoutes = require("./routers/authRoutes");
 const productRoutes = require("./routers/productRoutes");
 const cartRoutes = require("./routers/cartRoutes");
-const orderRoutes = require("./routers/orderRoutes")
-const adminRoutes = require("./routers/adminRoutes")
+const orderRoutes = require("./routers/orderRoutes");
+const adminRoutes = require("./routers/adminRoutes");
+
 const app = express();
 connectDB();
 
 app.use(express.json());
 app.use(cookieParser());
 
-const allowedOrigins = ["http://localhost:3000", "http://localhost:3001"];
+
+const allowedOrigins = [
+    "http://localhost:3000",
+    "http://localhost:3001",
+    "https://admin-ecommerce-app.web.app",
+    "https://ecommerce-app-2fa22.web.app"
+];
+
 app.use(cors({
     origin: function(origin, callback) {
         if (!origin || allowedOrigins.includes(origin)) {
@@ -26,18 +36,17 @@ app.use(cors({
         }
     },
     credentials: true
-}))
+}));
 
-// Routes
+
 app.use("/api/auth", authRoutes);
 app.use("/api/products", productRoutes);
 app.use("/api/carts", cartRoutes);
 app.use("/api", orderRoutes);
-app.use("/api/admin", adminRoutes)
+app.use("/api/admin", adminRoutes);
+
 
 const server = http.createServer(app);
-
-
 const io = new Server(server, {
     cors: {
         origin: allowedOrigins,
@@ -53,6 +62,7 @@ io.on("connection", (socket) => {
         console.log("❌ User disconnected:", socket.id);
     });
 });
+
 
 const PORT = process.env.PORT || 5000;
 server.listen(PORT, () => {

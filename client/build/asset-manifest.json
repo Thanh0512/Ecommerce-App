@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/static/css/main.0f2699e9.chunk.css",
-    "main.js": "/static/js/main.f2f042c3.chunk.js",
-    "main.js.map": "/static/js/main.f2f042c3.chunk.js.map",
+    "main.js": "/static/js/main.9f3353cf.chunk.js",
+    "main.js.map": "/static/js/main.9f3353cf.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.a7d91108.js",
     "runtime-main.js.map": "/static/js/runtime-main.a7d91108.js.map",
-    "static/js/2.f8018a35.chunk.js": "/static/js/2.f8018a35.chunk.js",
-    "static/js/2.f8018a35.chunk.js.map": "/static/js/2.f8018a35.chunk.js.map",
+    "static/js/2.4ff2d353.chunk.js": "/static/js/2.4ff2d353.chunk.js",
+    "static/js/2.4ff2d353.chunk.js.map": "/static/js/2.4ff2d353.chunk.js.map",
     "static/js/3.8c5a58e6.chunk.js": "/static/js/3.8c5a58e6.chunk.js",
     "static/js/3.8c5a58e6.chunk.js.map": "/static/js/3.8c5a58e6.chunk.js.map",
     "index.html": "/index.html",
     "static/css/main.0f2699e9.chunk.css.map": "/static/css/main.0f2699e9.chunk.css.map",
-    "static/js/2.f8018a35.chunk.js.LICENSE.txt": "/static/js/2.f8018a35.chunk.js.LICENSE.txt",
+    "static/js/2.4ff2d353.chunk.js.LICENSE.txt": "/static/js/2.4ff2d353.chunk.js.LICENSE.txt",
     "static/media/Auth.css": "/static/media/banner1.4a22881c.jpg",
     "static/media/product_1.b24c110a.png": "/static/media/product_1.b24c110a.png",
     "static/media/product_2.1bc52f89.png": "/static/media/product_2.1bc52f89.png",
@@ -21,8 +21,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.a7d91108.js",
-    "static/js/2.f8018a35.chunk.js",
+    "static/js/2.4ff2d353.chunk.js",
     "static/css/main.0f2699e9.chunk.css",
-    "static/js/main.f2f042c3.chunk.js"
+    "static/js/main.9f3353cf.chunk.js"
   ]
 }
